@@ -1,16 +1,29 @@
 # Taglines from buyer words
 
-Give your agent a company URL. It reads the site, works out who buys, and looks for what buyers say in public reviews and customer stories. You get tagline ideas for the whole product, with a concrete subhead and the proof each line would need.
+Find tagline ideas for your website using what customers say in reviews and interviews. Start with your website address.
 
-[See a run for a fictional expense software company](skills/taglines/example.md)
+## Try it in Claude on the web
 
-## Try it in Claude
+1. [Download the skill ZIP](https://github.com/clementrog/taglines-from-buyer-words/releases/latest/download/taglines.zip)
+2. Open [Plugins in Claude](https://claude.ai/plugins), click Add, choose Upload plugin, and select the ZIP you downloaded
+3. Open a new chat. Copy this message and replace `https://example.com` with your website address
 
-Download [taglines.zip](https://github.com/clementrog/taglines-from-buyer-words/releases/latest/download/taglines.zip) and upload it in Claude. [Claude's skill upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+```text
+Use the taglines skill for https://example.com.
+```
 
-## Install in Claude Code or Codex
+If your Claude sidebar shows Customize, use the [skill upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-Run the command for your agent from the folder where you want to use the skill.
+## What you'll get
+
+Claude reads your site to work out what you sell and who buys it, then looks for customer quotes. You get tagline ideas with a line to put underneath each one and the evidence behind it. [See a fictional example](skills/taglines/example.md)
+
+You can add quotes from your own interviews or ask Claude to read your calls if you've connected Claap.
+
+<details>
+<summary>Install in Claude Code or Codex</summary>
+
+Run the command for your agent from the folder where you want to use it.
 
 ```sh
 gh skill install clementrog/taglines-from-buyer-words taglines --agent claude-code
@@ -20,14 +33,8 @@ gh skill install clementrog/taglines-from-buyer-words taglines --agent claude-co
 gh skill install clementrog/taglines-from-buyer-words taglines --agent codex
 ```
 
-You can also copy the [taglines folder](skills/taglines) into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex. Start a new session and ask it to use the taglines skill.
+You can also copy the [taglines folder](skills/taglines) into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex. Start a new session and use the same prompt.
 
-## Start with a URL
-
-Use the taglines skill for [your website URL].
-
-The URL-only run uses web search. If there are few public buyer quotes, add a few from interviews or reviews. You can also ask it to read the last 180 days of buyer calls through Claap.
-
-The skill runs in your agent and leaves connected tools read-only. Check your agent's data settings before pasting private quotes.
+</details>
 
 By [Clément Rog](https://clementrog.dev).
