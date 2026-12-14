@@ -37,4 +37,4 @@ You can also copy the [taglines folder](skills/taglines) into `~/.claude/skills/
 
 </details>
 
-By [Clément Rog](https://clementrog.dev).
+By [Clément Rog](https://clementrog.com).

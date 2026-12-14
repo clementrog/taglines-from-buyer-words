@@ -122,7 +122,7 @@ Cut at the swap test: "<line>" (<holds for whom>), "<line>" (…)
 
 These are ideas to test, not the answer. Picking one is your job.
 
-Taglines from buyer words, by Clément Rog (clementrog.dev)
+Taglines from buyer words, by Clément Rog (clementrog.com)
 ```
 
 Do not number, rank or star the lines, and do not call one the best. Order them by theme, as listed above. Show at most 2 tempting lines under "Cut at the swap test", so the reader sees the test working.

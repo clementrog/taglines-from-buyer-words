@@ -40,4 +40,4 @@ Cut at the swap test: "Stop finding out about spend three weeks late." (holds fo
 
 These are ideas to test, not the answer. Picking one is your job.
 
-Taglines from buyer words, by Clément Rog (clementrog.dev)
+Taglines from buyer words, by Clément Rog (clementrog.com)
