@@ -1,6 +1,6 @@
 ---
 name: taglines
-description: Turn what buyers actually said (recorded calls in Claap, or pasted quotes, interview notes, reviews, support tickets, survey answers) into whole-product tagline ideas with concrete subheads underneath, each tied to buyer words and checked against a competitor swap test, on one page worth forwarding. Use when someone asks for tagline ideas, headline ideas from customer words, to find a tagline, a homepage headline from what customers say, or says "taglines". Reads only.
+description: Start with a company URL and research what it sells, who buys it, and what buyers say in public. Turn buyer words from public sources, supplied quotes, or Claap calls into whole-product tagline ideas with concrete subheads and a competitor check. Use when someone asks for tagline ideas, a homepage headline based on buyer words, or says "taglines". Reads only.
 license: MIT
 ---
 
@@ -12,7 +12,7 @@ The words come from buyers, not from formulas. Plain words, short sentences.
 
 ## 1. Who buys, and what they buy
 
-Ask for the company's site if the person has not given it, and fetch the homepage. If the fetch fails, ask for one sentence on what the company sells and to whom.
+A public URL is enough to start. Open the given page and follow relevant product, pricing or customer pages. If the site is unavailable, try public search for the company and its product pages. Ask for the URL only if the company and site are unclear from the request.
 
 From the site and buyer words, write two short lines:
 - **Who buys:** the person who signs, what they own, and what they are judged on, such as a small agency owner responsible for client renewals and team time
@@ -20,13 +20,20 @@ From the site and buyer words, write two short lines:
 
 Get the buyer right before anything else. A line that speaks to the wrong person fails, however good it sounds. If the buyer runs work for their own clients (books, campaigns, payroll), "your books" speaks to the client, not the buyer. Every tagline and subhead must speak to the buyer about their own job.
 
-If you cannot tell who signs, ask.
+Use the offer, pricing and buyer roles to infer who signs. Mark an inference as likely and cite what points to that role. Ask one focused question only if the available evidence leaves multiple plausible buyers or products and the choice would change the tagline.
 
 ## 2. Buyer words
 
-Take them from whatever the person gives: pasted quotes, files, notes, reviews, support tickets, survey answers. If they give nothing and Claap's tools are loaded, offer to read their recorded calls (below). If neither, ask them to paste or point to what buyers said.
+Use any buyer evidence provided, such as quotes, notes, reviews, support tickets or survey answers. Use Claap when the person asks to use their calls. With a URL alone, research public sources first.
 
 Keep only what buyers said, never what the seller's team said or wrote about them. Keep exact phrases: never fix grammar, cut only with an ellipsis (…). If a phrase is in another language than the reader's, keep it and add a translation in brackets after it.
+
+### From public sources
+
+- Search for customer stories, independent reviews and public discussions about why buyers chose the product, what they replaced and what changed after using it
+- Open the original page and use short excerpts clearly spoken or written by a buyer. On the company's site, use attributed customer quotes. Use the site's own copy to understand the offer
+- Link each public quote to its source. Favor recent evidence from distinct buyers and count a quote repeated in several places once
+- If the public evidence is sparse or web access is unavailable, share what you could establish. Ask for the smallest missing input, such as a few buyer quotes, only if you need it to continue. Skip tagline claims you cannot ground in buyer words
 
 ### From Claap
 
@@ -41,7 +48,7 @@ Keep only what buyers said, never what the seller's team said or wrote about the
 
 ### Themes
 
-Group buyer words into the 2 to 4 themes buyers repeat most. A theme earns its place when it comes back across buyers, not when one buyer says it well. Quote recurring phrases with who said them (first name, company) if known.
+Group buyer words into up to 4 recurring themes. A theme earns its place when it comes back across buyers. Quote recurring phrases with who said them (first name, company) if known. If a useful observation comes from just one buyer, label it that way.
 
 In your notes, separate two levels:
 - **Whole-job stakes:** what buyers want for all their work, or refuse to live with across the product. These feed the taglines
@@ -78,7 +85,7 @@ Then cut every tagline that does any of these:
 
 Take 2 or 3 alternatives buyers would choose for the same job. Start with the incumbent and the other tools buyers are considering. Include a workaround when buyers use it to do that job in place of the product. If they named no alternatives, choose the most likely ones and say how you picked them.
 
-Put each name in each surviving tagline, in place of the product. If the tagline still holds for that rival, cut it. Use what buyers said about that rival and the exact promise in the line. Praise for your product or criticism of a rival on a different point leaves the comparison open. Cut the tagline if any comparison is still open.
+Put each name in each surviving tagline, in place of the product. If the tagline still holds for that rival, cut it. Check the exact promise against buyer experience and public product documentation that directly answers the comparison. Praise for your product, a rival's silence, or criticism on a different point leaves the comparison open. Cut the tagline if any comparison is still open.
 
 Keep at most 5 taglines. If fewer than 3 survive, say why after the cuts. If none survive, name the strongest buyer theme and the evidence missing for a tagline.
 
@@ -86,7 +93,7 @@ Under each surviving tagline, write **one subhead** in the site's language. Use 
 
 ## 6. The page
 
-Write fixed text in the language of the person running the skill. Keep taglines and subheads in the site's language, and buyer words exact as said. Use this shape and nothing more:
+Write fixed text in the language of the person running the skill. Keep taglines and subheads in the site's language, and buyer words exact as said. Link the public sources for the product, buyer quotes and competitor comparisons beside the lines they support. Use this shape:
 
 ```
 <site domain or company>
@@ -124,8 +131,7 @@ If the buyer words are thin (one buyer, a handful of phrases), say so under the 
 
 ## 7. Privacy
 
-The page holds customers' names and words.
-- At the top of your reply, outside the page, say it is for internal use, and offer a version with names replaced by role and company size before anyone shares it outside the company
+- If you used private buyer material, mark the page for internal use and offer a version with names replaced by role and company size for sharing
 - Show the page in your reply. Save it to a file only if the person asks, where they ask
 - Never post, send or upload it anywhere. Never write to any connected tool
 
